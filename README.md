@@ -1,6 +1,7 @@
 # Hélène 
 
-Master Ingénierie Mathématique
+Diplômée d'un master Ingénierie Mathématique, mention très bien (Université Bretagne Sud)
+
 Recherche opérationnelle, data science (machine learning), vision industrielle, traitement du signal et des images, .
 
 ## Projets
