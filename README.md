@@ -1,7 +1,7 @@
 # Hélène 
 
-Ingénieure en mathématiques appliquées (Master Ingénierie Mathématique, mention très bien).
-Recherche opérationnelle, data science, vision industrielle, traitement du signal et des images, .
+Master Ingénierie Mathématique
+Recherche opérationnelle, data science (machine learning), vision industrielle, traitement du signal et des images, .
 
 ## Projets
 
