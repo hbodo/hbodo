@@ -1,8 +1,6 @@
 # Hélène 
 
-Diplômée d'un master Ingénierie Mathématique, mention très bien (Université Bretagne Sud)
-
-Recherche opérationnelle, data science (machine learning), vision industrielle, traitement du signal et des images, .
+Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voici quelques projets personnels. Ils sont orientés data science (machine learning) et recherche opérationnelle. Le but est d’utiliser les données des entreprises pour optimiser les flux et la planification.
 
 ## Projets
 
