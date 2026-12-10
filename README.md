@@ -1,4 +1,4 @@
-# Hélène 
+# hbodo 
 
 Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voici quelques projets personnels. Ils sont orientés data science (machine learning) et recherche opérationnelle. Le but est d’utiliser les données des entreprises pour optimiser les flux et la planification.
 
@@ -23,5 +23,6 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
   sur la période de test.
   *Python, scikit-learn, Jupyter*
 
-  
+  ###
+  Contact Github : 160721380+hbodo@users.noreply.github.com
 
