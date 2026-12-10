@@ -5,7 +5,7 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
 ## Projets
 
 ### Optimisation et planification
-- **[Planning de shifts](https://github.com/hbodo/workforce-scheduling-optimization)** :
+- **[Planning de shifts](https://github.com/hbodo/planification-shift)** :
   modèle d'affectation de 20 employés à 21 shifts avec préférences, analyse de l'influence des poids.
   *Julia, JuMP, HiGHS, Jupyter*
 
