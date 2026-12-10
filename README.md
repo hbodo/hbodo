@@ -4,6 +4,14 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
 
 ## Projets
 
+### Optimisation 
+- **[Optimisation de la tournée du Père Noël en Saône-et-Loire](https://github.com/hbodo/tournee-pere-noel)** :
+  Quel est le plus court chemin pour passer une fois par chacune des 563 communes de Saône-et-Loire en imposant la commune de départ et celle de fin ?
+  Il s'agit d'une déclinaison du problème du voyageur de commerce pour Noël. La résolution est proposée selon 3 méthodes différentes. 
+  
+  *Python, Jupyter, scikit-learn, PuLP*
+
+
 ### Optimisation et planification
 - **[Planning de shifts](https://github.com/hbodo/planification-shift)** :
   modèle d'affectation de 20 employés à 21 shifts avec préférences, analyse de l'influence des poids.
