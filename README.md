@@ -34,6 +34,6 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
   
   *Python, scikit-learn, Jupyter*
 
-  ###
-  Contact Github : 160721380+hbodo@users.noreply.github.com
+### Contact Github 
+160721380+hbodo@users.noreply.github.com
 
