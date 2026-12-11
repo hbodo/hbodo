@@ -9,7 +9,7 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
   Quel est le plus court chemin pour passer une fois par chacune des 563 communes de Saône-et-Loire en imposant la commune de départ et celle de fin ?
   Il s'agit d'une déclinaison du problème du voyageur de commerce pour Noël. La résolution est proposée selon 3 méthodes différentes. 
   
-  *Python, Jupyter, scikit-learn, PuLP*
+  *Python, Jupyter, geopandas, pandas, ortools, PuLP*
 
 
 ### Optimisation et planification
@@ -23,7 +23,7 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
   prévision des ventes d'un produit dans un magasin (jeu Kaggle Store Item Demand Forecasting),
   puis décision de réapprovisionnement sur 14 jours par optimisation.
   
-  *Python, Jupyter, scikit-learn, PuLP*
+  *Python, pandas, NumPy, Matplotlib, scikit-learn, Jupyter, PuLP*
 
 ### Data science 
 - **[SECOM : détection de défauts en fabrication de semi-conducteurs](https://github.com/hbodo/SECOM)** :
@@ -32,7 +32,7 @@ Diplômée d'un master Ingénierie Mathématique (Université Bretagne Sud), voi
   comparaison systématique à une référence naïve. Résultat rapporté tel quel : pas de gain mesurable
   sur la période de test.
   
-  *Python, scikit-learn, Jupyter*
+  *Python, scikit-learn, pandas, NumPy, Matplotlib, Seaborn, Jupyter*
 
 ### Contact Github 
 160721380+hbodo@users.noreply.github.com
