@@ -34,6 +34,4 @@ Diplômée d'un master Ingénierie Mathématique, voici quelques projets personn
   
   *Python, scikit-learn, pandas, NumPy, Matplotlib, Seaborn, Jupyter*
 
-### Contact Github 
-160721380+hbodo@users.noreply.github.com
 
