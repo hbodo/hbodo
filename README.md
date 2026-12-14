@@ -4,7 +4,7 @@ Diplômée d'un master Ingénierie Mathématique, voici quelques projets personn
 
 ## Projets
 
-### Optimisation 
+### Optimisation et Programmation linéaire en nombres entiers
 - **[Optimisation de la tournée du Père Noël en Saône-et-Loire](https://github.com/hbodo/tournee-pere-noel)** :
   Quel est le plus court chemin pour passer une fois par chacune des 563 communes de Saône-et-Loire en imposant la commune de départ et celle de fin ?
   Il s'agit d'une déclinaison du problème du voyageur de commerce pour Noël. La résolution est proposée selon 3 méthodes différentes. 
